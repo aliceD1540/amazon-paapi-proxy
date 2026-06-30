@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "amazon-paapi-proxy",
+  "main": "src/index.js",
+  "compatibility_date": "2026-07-01",
+  "vars": {
+    "RECOMMENDED_ITEMS_URL": "https://example.pages.dev/recommended-items.json",
+    "PAAPI_ENDPOINT": "https://webservices.amazon.co.jp/paapi5/getitems",
+    "PAAPI_HOST": "webservices.amazon.co.jp",
+    "PAAPI_REGION": "us-west-2",
+    "PAAPI_MARKETPLACE": "www.amazon.co.jp",
+  },
+  "observability": {
+    "enabled": true,
+  },
+}
